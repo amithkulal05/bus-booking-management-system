@@ -1,3 +1,5 @@
+Output: https://github.com/amithkulal05/bus-booking-management-system/blob/master/Screenshot%202026-11-30%20223536.png
+
 # Bus Travel Booking Management System
 
 A Spring Boot REST API mini-project with MySQL, Spring Data JPA, HTML, Bootstrap 5 and Vanilla JavaScript.
