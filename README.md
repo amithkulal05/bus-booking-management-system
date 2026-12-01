@@ -2,7 +2,9 @@ Output: https://github.com/amithkulal05/bus-booking-management-system/blob/maste
 
 output: https://github.com/amithkulal05/bus-booking-management-system/blob/master/Screenshot%202026-12-01%20093927.png
 
-outpu: https://github.com/amithkulal05/bus-booking-management-system/blob/master/Screenshot%202026-12-01%20093950.png
+output: https://github.com/amithkulal05/bus-booking-management-system/blob/master/Screenshot%202026-12-01%20093950.png
+
+output: https://github.com/amithkulal05/bus-booking-management-system/blob/master/Screenshot%202026-12-01%20095110.png 
 
 
 # Bus Travel Booking Management System
