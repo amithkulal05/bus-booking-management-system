@@ -126,29 +126,32 @@ The application provides backend operations for bus and booking management.
 
 **Deployed Application:** https://bus-booking-management.onrender.com/
 
-**GitHub Repository:**  
+**GitHub Repository:**  https://github.com/amithkulal05/bus-booking-management-system
 
 
 ## 9. Screenshots
 
 
 ### 1. Home Page
- <img width="1905" height="912" alt="home-page" src="https://github.com/user-attachments/assets/c81f69f8-80c2-4d33-8bd7-5b3e48da3c61" />
+
+<img width="830" height="489" alt="Home page" src="https://github.com/user-attachments/assets/aaa4b187-eef8-49c2-8bb7-9e334f9a4474" />
 
 ### 2. Bus Search Page
-<img width="1897" height="456" alt="bus-search" src="https://github.com/user-attachments/assets/49f1b6da-7d26-422c-aa16-90f373a91edb" />
 
-### 3. Available Buses
-<img width="1917" height="912" alt="available-buses" src="https://github.com/user-attachments/assets/f47d5647-b4de-476d-96a8-7dc411c6cd0e" />
+<img width="866" height="391" alt="Bus search page" src="https://github.com/user-attachments/assets/32119372-f6eb-4d3e-849b-69573da9d3cf" />
 
-### 4. Seat Selection
-<img width="1906" height="920" alt="seat-selection" src="https://github.com/user-attachments/assets/0424038f-fb94-4f4b-8270-cc33e2c6e19c" />
 
-### 5. Ticket Booking
-<img width="800" height="340" alt="ticket-booking" src="https://github.com/user-attachments/assets/2a9004b2-c3ba-4039-b70d-43d66af9a3b0" />
+### 3. Ticket Booking
+<img width="851" height="443" alt="Ticket Booking" src="https://github.com/user-attachments/assets/b7a8bfa8-6d3c-4cdf-86f2-9d5d856ee732" />
 
-### 6. Booking Reports
-<img width="1897" height="905" alt="booking-reports" src="https://github.com/user-attachments/assets/3496923f-a6ad-4e9b-8eda-43229709209b" />
+
+### 4. Booking Reports
+
+<img width="831" height="500" alt="Booking Reports" src="https://github.com/user-attachments/assets/838e4265-4d12-415f-88e3-c267758ac9c7" />
+
+### 5. Update Booking
+
+<img width="849" height="488" alt="Update Booking" src="https://github.com/user-attachments/assets/871e5ff4-d0c5-4395-8943-38def2201d68" />
 
 
 ## 10. Project Resources
@@ -161,9 +164,9 @@ The application provides backend operations for bus and booking management.
 
 ## 11. Author Details
 
-**Name:** ADITYA B HARAKUNI
+**Name:** AMITH A KULAL
 
-**USN / Roll Number:** 4AL24CS012
+**USN / Roll Number:** 4AL24CS022
 
 ---
 
