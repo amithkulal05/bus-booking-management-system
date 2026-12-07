@@ -1,4 +1,4 @@
-Bus Booking System
+**Bus Booking System**
 A web-based Bus Booking System developed using Java, Spring Boot, MySQL, HTML, CSS, JavaScript and Bootstrap.
 
 The Bus Booking System allows users to explore available buses, search routes, select travel dates, choose seats, book tickets and manage their bookings.
